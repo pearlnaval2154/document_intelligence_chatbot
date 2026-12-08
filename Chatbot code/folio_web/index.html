@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Folio · PDF Chat</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/folio.css">
+</head>
+<body>
+  <div id="app" class="app"></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <dialog id="confirm" class="confirm"><form method="dialog">
+    <h2 id="confirm-title"></h2><p id="confirm-message"></p>
+    <div class="button-row"><button class="button" value="cancel" autofocus>Cancel</button><button class="button danger" value="yes">Delete</button></div>
+  </form></dialog>
+  <dialog id="duplicate" class="confirm" aria-labelledby="duplicate-title"><form method="dialog">
+    <h2 id="duplicate-title">This PDF is already in your Library</h2>
+    <p id="duplicate-message"></p>
+    <div class="button-row"><button class="button" value="cancel">Skip</button><button class="button" value="keep">Keep both</button><button class="button primary" value="reuse" autofocus>Use existing</button></div>
+  </form></dialog>
+  <input id="upload" type="file" accept=".pdf,application/pdf" multiple hidden>
+  <input id="replacement" type="file" accept=".pdf,application/pdf" hidden>
+  <script type="module" src="/static/folio.js"></script>
+</body>
+</html>

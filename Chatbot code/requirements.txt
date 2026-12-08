@@ -1,0 +1,19 @@
+# Folio app
+starlette==1.10.0
+uvicorn==0.54.0
+python-multipart==0.0.34
+httpx==0.28.1
+numpy==2.5.5
+
+# PDF loading, layout, tables and OCR
+pypdf[crypto]==6.21.4
+pypdfium2==5.15.2
+docling[rapidocr]==2.150.1
+onnxruntime==1.32.0
+
+# Vector search and models (entailment checker, comparison embedders, reranker)
+faiss-cpu==1.16.0
+torch==2.15.0
+transformers==5.23.0
+sentence-transformers==6.3.0
+huggingface_hub==1.33.0

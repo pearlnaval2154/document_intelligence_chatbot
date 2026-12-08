@@ -1,0 +1,8 @@
+.venv
+.models
+.local-data/
+QA/
+__pycache__/
+checkpoints/
+.claude/settings.local.json
+eval/cache/
